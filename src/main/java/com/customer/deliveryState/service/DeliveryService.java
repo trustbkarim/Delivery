@@ -1,6 +1,5 @@
 package com.customer.deliveryState.service;
 
-import com.customer.deliveryState.dao.DeliveryEntity;
 import com.customer.deliveryState.records.DeliveryResponse;
 import com.customer.deliveryState.records.UpdateDeliveryRequest;
 
